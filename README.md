@@ -41,6 +41,8 @@ The project contains 7 main tables:
 | registration_date| DATE         | Registration date               |
 | address          | VARCHAR(255) | Customer address                |
 
-### Categories Table
+## Categories Table
+
+
 
 
